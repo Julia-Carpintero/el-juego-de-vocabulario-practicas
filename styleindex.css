@@ -1,0 +1,54 @@
+
+
+
+
+
+
+body {
+    background-image: url('imagen/plantillaportada.png');
+    background-size: 80% auto;       /* 80% del ancho, altura automática */
+    background-repeat: no-repeat;
+    background-position: center;
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    background-color: bisque;
+}
+
+
+
+
+/* Estilo para el contenedor del botón */
+.contenedor-boton {
+    position: absolute;
+    bottom: 100px; /* Ajusta la distancia desde la parte inferior */
+    left: 50%;
+    transform: translateX(-50%); /* Centra horizontalmente */
+}
+
+/* Estilo para el botón */
+.jugar-boton {
+    background-color: pink;
+    color: black;
+    padding: 30px 70px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    text-align: center;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.texto-jugar {
+    font-size: 2rem;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+}
+
+/* Efecto al pasar el ratón sobre el botón */
+.jugar-boton:hover {
+    background-color: palevioletred;
+    transform: scale(1.1); /* Aumenta el tamaño del botón al 110% */
+}
+
+
+
+
